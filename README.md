@@ -21,8 +21,8 @@ The idea is simple: keep the timestamp and data storage on the board, without de
 
 <!-- Add your single PCB/project photo at: assets/data-logger-pcb.jpg -->
 <p align="center">
-  <img src="assets/data-logger-pcb.jpg" alt="Embedded Time-Stamped Data Logger PCB" width="85%" />
-</p>
+  <img width="480" height="351" alt="PIC" src="https://github.com/user-attachments/assets/9d74dd7c-7c4e-412d-b69c-e5b73578705f" />
+
 
 ## 🔥 What’s on the board?
 
